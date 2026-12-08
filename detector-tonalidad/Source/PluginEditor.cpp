@@ -18,8 +18,7 @@ juce::String keyName (const keydet::Candidate& c)
 
 juce::Font font (float height, bool bold = false)
 {
-    return juce::Font (juce::FontOptions (height, bold ? juce::Font::bold : juce::Font::plain));
-}
+        return juce::Font (height, bold ? juce::Font::bold : juce::Font::plain);}
 }
 
 DetectorEditor::DetectorEditor (DetectorProcessor& p) : AudioProcessorEditor (p), processor (p)
