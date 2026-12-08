@@ -3,7 +3,7 @@ on: [push, workflow_dispatch]
 
 jobs:
   windows:
-    runs-on: windows-latest
+        runs-on: windows-2022
     steps:
       - uses: actions/checkout@v6
       - run: cmake -S detector-tonalidad -B build -A x64
